@@ -1,6 +1,6 @@
 # Low-Dimensional Topology and Geometric Group Theory: Research Papers Database
 
-A searchable database of research papers in low-dimensional topology, mapping class groups, Teichmüller theory and geometric group theory, published in 39 leading mathematics journals from 1904 to the present. It currently lists about 7,000 core papers, about 1,600 closely related papers and 4,500 authors.
+A searchable database of research papers in low-dimensional topology, mapping class groups, Teichmüller theory and geometric group theory, published in 39 leading mathematics journals from 1904 to the present. It currently lists about 7,000 core papers, about 1,600 closely related papers and 4,600 authors.
 
 *This database is actively maintained and is being extended continually to cover more papers, researchers and journals.*
 
@@ -44,7 +44,7 @@ Acta Mathematica · Advances in Mathematics · Algebraic & Geometric Topology ·
 
 Each record carries a status:
 
-- **Verified:** the title, year, volume, issue and pages agree with the publisher's Crossref record, or with two independent reads of zbMATH. This covers almost all records (8,624 of 8,630 as of November 2026).
+- **Verified:** the title, year, volume, issue and pages agree with the publisher's Crossref record, or with two independent reads of zbMATH. This covers almost all records (8,665 of 8,671 as of December 2026).
 - **Checked:** read once from zbMATH and passed consistency checks.
 
 The few records where Crossref and zbMATH still disagree carry a note saying which fields differ.
